@@ -1,0 +1,31 @@
+<mvc:View
+	xmlns="sap.m"
+	xmlns:mvc="sap.ui.core.mvc"
+	controllerName="lmco.ces.preq.controller.Item"	
+	xmlns:f="sap.ui.layout.form">
+	<VBox>
+		<f:SimpleForm id="SimpleFormShipAddress"
+			editable="false"
+			layout="ResponsiveGridLayout"
+			title="Item Delivery Info"
+			labelSpanL="3"
+			labelSpanM="3"
+			emptySpanL="4"
+			emptySpanM="4"
+			columnsL="1"
+			columnsM="1" >
+			<f:content>
+				<Label text="{i18n>detailName}" />
+				<Text text="{DesVendor}" />
+				<Label text="{i18n>detailShippingStreet}" />
+				<Text text="{Address}" />
+				<Label text="{i18n>detailShippingZIPCodeCity}" />
+				<Text text="{ShipPostalCode} {ShipCity}" />
+				<Label text="{i18n>detailShippingRegion}" />
+				<Text text="{ShipRegion}" />
+				<Label text="{i18n>detailShippingCountry}" />
+				<Text text="{ShipCountry}" />
+			</f:content>
+		</f:SimpleForm>
+	</VBox>
+</mvc:View>

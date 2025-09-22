@@ -1,0 +1,11 @@
+<mvc:View
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
+    xmlns:html="sap.ui.commons"
+    controllerName="lmco.ces.preq.controller.Print"
+>
+    <html:HTML
+		id="__printPage"
+        width="100%"
+    />
+</mvc:View>
